@@ -1,0 +1,2 @@
+cases/**/*.sh text eol=lf
+/test_launchers.sh text eol=lf
